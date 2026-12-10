@@ -93,14 +93,6 @@ python test1.py \
   --device cuda:6
 ```
 
-## Main Results
-
-We compare DSGAN with representative state-of-the-art methods on three widely used TVG benchmark datasets, as summarized in the following table.
-Overall, DSGAN achieved leading performance across the three benchmarks.
-The results of [UniSDNet*](https://github.com/xian-sh/UniSDNet) were reproduced using its publicly available source code.
-
-![](./images/table2.png)
-
 ## More Information
 
 ### Acknowledgements
