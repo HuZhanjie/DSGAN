@@ -90,13 +90,6 @@ python test1.py \
   --device cuda:6
 ```
 
-## 主要结果
-
-我们在三个广泛使用的视频时序定位（TVG）基准数据集上，将 DSGAN 与代表性的先进方法进行了对比，结果汇总于下表。
-总体而言，DSGAN 在三个基准上取得了领先性能。[UniSDNet*](https://github.com/xian-sh/UniSDNet) 的结果系采用其公开源代码复现得到。
-
-![](./images/table2.png)
-
 ## 更多信息
 
 ### 致谢
